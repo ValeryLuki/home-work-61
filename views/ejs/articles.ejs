@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    <ul>
+      <% articles.forEach(article => { %>
+      <li><a href="/articles/<%= article.id %>"><%= article.title %></a></li>
+      <% }) %>
+    </ul>
+    <a href="/">← На головну</a>
+  </body>
+</html>
